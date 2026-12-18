@@ -1,0 +1,87 @@
+{
+  "n_rows": 1337,
+  "n_cols": 7,
+  "raw_rows": 1338,
+  "missing": {
+    "age": 0,
+    "sex": 0,
+    "bmi": 0,
+    "children": 0,
+    "smoker": 0,
+    "region": 0,
+    "charges": 0
+  },
+  "duplicates": 1,
+  "describe": {
+    "age": {
+      "mean": 39.22,
+      "std": 14.04,
+      "min": 18.0,
+      "q1": 27.0,
+      "median": 39.0,
+      "q3": 51.0,
+      "max": 64.0
+    },
+    "bmi": {
+      "mean": 30.66,
+      "std": 6.1,
+      "min": 15.96,
+      "q1": 26.29,
+      "median": 30.4,
+      "q3": 34.7,
+      "max": 53.13
+    },
+    "children": {
+      "mean": 1.1,
+      "std": 1.21,
+      "min": 0.0,
+      "q1": 0.0,
+      "median": 1.0,
+      "q3": 2.0,
+      "max": 5.0
+    },
+    "charges": {
+      "mean": 13279.12,
+      "std": 12110.36,
+      "min": 1121.87,
+      "q1": 4746.34,
+      "median": 9386.16,
+      "q3": 16657.72,
+      "max": 63770.43
+    }
+  },
+  "smoker_stats": {
+    "no": {
+      "n": 1063,
+      "mean": 8440.66
+    },
+    "yes": {
+      "n": 274,
+      "mean": 32050.23
+    }
+  },
+  "corr": {
+    "age": 0.2983,
+    "bmi": 0.1984,
+    "children": 0.0674,
+    "smoker_flag": 0.7872
+  },
+  "sex_counts": {
+    "male": 675,
+    "female": 662
+  },
+  "region_counts": {
+    "southeast": 364,
+    "southwest": 325,
+    "northwest": 324,
+    "northeast": 324
+  },
+  "mean_charges": 13279.12,
+  "median_charges": 9386.16,
+  "quantiles": {
+    "q25": 4746.34,
+    "q50": 9386.16,
+    "q75": 16657.72,
+    "q90": 34832.74
+  }
+}

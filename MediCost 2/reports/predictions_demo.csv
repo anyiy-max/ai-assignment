@@ -1,0 +1,13 @@
+﻿age,sex,bmi,children,smoker,region,predicted_charges,risk_grade
+56,female,39.82,0,no,southeast,12549.77,높음
+49,male,29.83,1,no,northeast,10731.08,높음
+18,male,15.96,0,no,northeast,3752.29,낮음
+46,male,19.855,0,no,northwest,8649.68,보통
+32,male,37.18,2,no,southeast,6441.58,보통
+21,male,28.975,0,no,northwest,3877.89,낮음
+38,male,19.3,0,yes,southwest,15261.85,높음
+53,male,28.88,0,no,northwest,12308.05,높음
+29,male,27.94,0,no,southeast,4941.53,보통
+58,male,36.08,0,no,southeast,12403.48,높음
+25,male,26.8,3,no,southwest,6188.54,보통
+35,male,27.1,1,no,southwest,6050.1,보통

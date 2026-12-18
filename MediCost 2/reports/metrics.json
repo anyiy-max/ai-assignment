@@ -1,0 +1,74 @@
+{
+  "best_model": "Gradient Boosting",
+  "best_params": {
+    "model__learning_rate": 0.03,
+    "model__max_depth": 2,
+    "model__min_samples_leaf": 3,
+    "model__n_estimators": 200
+  },
+  "final": {
+    "r2": 0.9003,
+    "mae": 2463.13,
+    "rmse": 4279.81,
+    "mape": 34.98
+  },
+  "cv_r2_mean": 0.846,
+  "cv_r2_std": 0.0233,
+  "train_rows": 1069,
+  "test_rows": 268,
+  "model_comparison": [
+    {
+      "model": "Gradient Boosting",
+      "cv_r2_mean": 0.8333,
+      "cv_r2_std": 0.0256,
+      "test_r2": 0.9022,
+      "test_mae": 2432.96,
+      "test_rmse": 4239.03,
+      "test_mape": 30.42
+    },
+    {
+      "model": "Linear Regression",
+      "cv_r2_mean": 0.8264,
+      "cv_r2_std": 0.0204,
+      "test_r2": 0.8874,
+      "test_mae": 2812.55,
+      "test_rmse": 4547.74,
+      "test_mape": 29.9
+    },
+    {
+      "model": "Ridge Regression",
+      "cv_r2_mean": 0.8256,
+      "cv_r2_std": 0.0194,
+      "test_r2": 0.8878,
+      "test_mae": 2812.34,
+      "test_rmse": 4541.23,
+      "test_mape": 29.59
+    },
+    {
+      "model": "Random Forest",
+      "cv_r2_mean": 0.8194,
+      "cv_r2_std": 0.028,
+      "test_r2": 0.8789,
+      "test_mae": 2660.67,
+      "test_rmse": 4717.92,
+      "test_mape": 38.84
+    },
+    {
+      "model": "Hist Gradient Boosting",
+      "cv_r2_mean": 0.8172,
+      "cv_r2_std": 0.0299,
+      "test_r2": 0.886,
+      "test_mae": 2782.68,
+      "test_rmse": 4577.73,
+      "test_mape": 38.0
+    }
+  ],
+  "figures": [
+    "C:\\Users\\Admin（无密码）\\WorkBuddy\\2026-11-30-10-18-34\\medcost\\reports\\figures\\fig1_target_distribution.png",
+    "C:\\Users\\Admin（无密码）\\WorkBuddy\\2026-11-30-10-18-34\\medcost\\reports\\figures\\fig2_correlation.png",
+    "C:\\Users\\Admin（无密码）\\WorkBuddy\\2026-11-30-10-18-34\\medcost\\reports\\figures\\fig3_bmi_charges.png",
+    "C:\\Users\\Admin（无密码）\\WorkBuddy\\2026-11-30-10-18-34\\medcost\\reports\\figures\\fig4_model_comparison.png",
+    "C:\\Users\\Admin（无密码）\\WorkBuddy\\2026-11-30-10-18-34\\medcost\\reports\\figures\\fig5_pred_vs_actual.png",
+    "C:\\Users\\Admin（无密码）\\WorkBuddy\\2026-11-30-10-18-34\\medcost\\reports\\figures\\fig6_importance.png"
+  ]
+}

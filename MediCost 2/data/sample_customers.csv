@@ -1,0 +1,13 @@
+﻿age,sex,bmi,children,smoker,region
+56,female,39.82,0,no,southeast
+49,male,29.83,1,no,northeast
+18,male,15.96,0,no,northeast
+46,male,19.855,0,no,northwest
+32,male,37.18,2,no,southeast
+21,male,28.975,0,no,northwest
+38,male,19.3,0,yes,southwest
+53,male,28.88,0,no,northwest
+29,male,27.94,0,no,southeast
+58,male,36.08,0,no,southeast
+25,male,26.8,3,no,southwest
+35,male,27.1,1,no,southwest
